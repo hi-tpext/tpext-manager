@@ -389,7 +389,7 @@ EOT;
         }
     }
 
-    private function buildList(Table &$table)
+    protected function buildList(Table &$table)
     {
         $table->show('id', 'ID');
         $table->show('key', '配置键');
@@ -454,7 +454,7 @@ EOT;
         }
     }
 
-    private function buildConfig(Form &$form, $default, $saved = [])
+    protected function buildConfig(Form &$form, $default, $saved = [])
     {
         $savedKeys = array_keys($saved);
 
@@ -551,7 +551,7 @@ EOT;
         }
     }
 
-    private function seveConfig($default, $data, $configKey, $filePath)
+    protected function seveConfig($default, $data, $configKey, $filePath)
     {
         $values = [];
 
